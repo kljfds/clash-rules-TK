@@ -28,12 +28,10 @@ DOMAIN-SUFFIX,geo.iproyal.com
 #轮换住宅IP
 IP-CIDR,205.196.9.64/32
 #张 美企 05 260313
-IP-CIDR,216.189.6.144/32
+IP-CIDR,135.132.26.55/32
 #齐 ACCU 01 240804
 IP-CIDR,109.166.48.92/32
 #张 ACCU 02 240915
 DOMAIN-SUFFIX,translate.googleapis.com
 DOMAIN-SUFFIX,translate.google.com
 DOMAIN-SUFFIX,gstatic.com
-#齐开权 以下
-92.112.157.129
